@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Cooperativa Quevedo</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,sans-serif;background:#fff;color:#222;}
+nav{background:#2e7d32;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:99;box-shadow:0 2px 8px rgba(0,0,0,.2);}
+nav .logo{color:#fff;font-size:1.4rem;font-weight:bold;}
+nav ul{list-style:none;display:flex;gap:20px;}
+nav ul a{color:rgba(255,255,255,.85);text-decoration:none;font-size:.95rem;}
+nav ul a:hover{color:#fff;}
+.hero{background:linear-gradient(135deg,#1b5e20,#43a047);color:#fff;text-align:center;padding:100px 20px;}
+.hero h1{font-size:3rem;margin-bottom:14px;}
+.hero p{font-size:1.2rem;opacity:.9;margin-bottom:32px;}
+.hero button{background:#fff;color:#2e7d32;border:none;padding:14px 36px;font-size:1rem;font-weight:bold;border-radius:50px;cursor:pointer;transition:.2s;}
+.hero button:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.2);}
+.section{padding:70px 32px;}
+.section.gray{background:#f4faf4;}
+h2{text-align:center;font-size:2rem;color:#2e7d32;margin-bottom:8px;}
+.sub{text-align:center;color:#666;margin-bottom:44px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:1100px;margin:0 auto;}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.1);transition:.3s;cursor:pointer;}
+.card:hover{transform:translateY(-8px);box-shadow:0 12px 32px rgba(46,125,50,.25);}
+.card-img{height:160px;display:flex;align-items:center;justify-content:center;font-size:5rem;}
+.card-body{padding:20px;}
+.card-body h3{color:#1b5e20;margin-bottom:8px;}
+.card-body p{color:#666;font-size:.9rem;line-height:1.6;margin-bottom:12px;}
+.tag{display:inline-block;background:#e8f5e9;color:#2e7d32;padding:3px 10px;border-radius:50px;font-size:.78rem;font-weight:bold;margin:2px;}
+.dest-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;max-width:900px;margin:0 auto;}
+.dest{background:linear-gradient(135deg,#2e7d32,#66bb6a);color:#fff;border-radius:14px;padding:28px 16px;text-align:center;cursor:pointer;transition:.3s;}
+.dest:hover{transform:scale(1.05);box-shadow:0 8px 24px rgba(46,125,50,.4);}
+.dest .ico{font-size:2.5rem;margin-bottom:10px;}
+.dest h3{font-size:1.05rem;margin-bottom:4px;}
+.dest p{font-size:.82rem;opacity:.85;}
+footer{background:#1b5e20;color:rgba(255,255,255,.7);text-align:center;padding:24px;font-size:.9rem;}
+footer span{color:#fff;font-weight:bold;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">🚌 Cooperativa Quevedo</div>
+  <ul>
+    <li><a href="#flota">Flota</a></li>
+    <li><a href="#destinos">Destinos</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <h1>🚌 Cooperativa Quevedo</h1>
+  <p>Viaja seguro, cómodo y puntual por todo el Ecuador</p>
+  <button onclick="document.getElementById('flota').scrollIntoView({behavior:'smooth'})">Ver Nuestra Flota</button>
+</div>
+
+<div class="section gray" id="flota">
+  <h2>Nuestra Flota</h2>
+  <p class="sub">Buses modernos para tu comodidad</p>
+  <div class="grid">
+    <div class="card">
+      <div class="card-img" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)">🚌</div>
+      <div class="card-body">
+        <h3>Bus Ejecutivo Premium</h3>
+        <p>Asientos reclinables, aire acondicionado y WiFi para viajes largos.</p>
+        <span class="tag">WiFi</span><span class="tag">A/C</span><span class="tag">Reclinable</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:linear-gradient(135deg,#2e7d32,#43a047)">🚍</div>
+      <div class="card-body">
+        <h3>Bus Interprovincial</h3>
+        <p>Salidas frecuentes con máxima puntualidad en rutas medias.</p>
+        <span class="tag">Puntual</span><span class="tag">Cómodo</span><span class="tag">Seguro</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img" style="background:linear-gradient(135deg,#388e3c,#81c784)">🚎</div>
+      <div class="card-body">
+        <h3>Bus Nocturno</h3>
+        <p>Viajes nocturnos con asientos cama y snack incluido.</p>
+        <span class="tag">Cama</span><span class="tag">Snack</span><span class="tag">Nocturno</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="destinos">
+  <h2>Destinos</h2>
+  <p class="sub">Conectamos las principales ciudades del Ecuador</p>
+  <div class="dest-grid">
+    <div class="dest"><div class="ico">🏙️</div><h3>Quevedo</h3><p>Ciudad base</p></div>
+    <div class="dest"><div class="ico">🏔️</div><h3>Quito</h3><p>4h 30min — $8.50</p></div>
+    <div class="dest"><div class="ico">🌊</div><h3>Guayaquil</h3><p>2h 30min — $5.00</p></div>
+    <div class="dest"><div class="ico">🌿</div><h3>Santo Domingo</h3><p>1h 30min — $3.50</p></div>
+  </div>
+</div>
+
+<footer>© 2026 <span>Cooperativa Quevedo</span> — Todos los derechos reservados</footer>
+
+</body>
+</html>
